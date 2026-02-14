@@ -1,5 +1,10 @@
-numpy
-pandas
-matplotlib
-seaborn
-scipy
+
+---
+
+## 🛠️ Technologies Used
+
+```python
+📚 Libraries: pandas, numpy, matplotlib, seaborn, scipy
+💻 Environment: Jupyter Notebook
+🔢 Analysis: Statistical testing (Chi-square, T-tests,Anderson,KStest)
+📈 Visualization: Boxplots, Histograms, Bar charts
